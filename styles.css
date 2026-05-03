@@ -1,0 +1,42 @@
+.product-card {
+  width: 400px;              /* card ki width */
+  height: 450px;             /* card ki height */
+  background-color: lightgray; /* background color */
+  border: 8px dotted orange; /* outer border */
+  padding: 20px;             /* andar ka gap */
+  margin: 30px auto;         /* center me lane ke liye */
+  text-align: center;        /* text center */
+}
+
+img {
+  width: 400px;              /* image width */
+  height: auto;              /* image proportion same */
+  display: block;
+  margin: 0 auto;            /* image center */
+}
+
+  .product-title {
+    font-size: 40px;           /* heading size */
+    font-weight: bold;         /* bold text */
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+.product-description {
+  width: 400px;
+  height: 120px;             /* fixed height */
+  overflow: scroll;          /* scroll bar show */
+  font-size: 20px;
+  text-align: left;          /* paragraph left side */
+  margin: 0 auto;
+}
+
+.product-price {
+  display: block;
+  font-size: 28px;
+  margin-top: 20px;
+  text-align: left;
+  margin-left: 50px;
+}
+.box[border: 2px solid black] {;
+border-image: url ("border.png") 30 round;}
